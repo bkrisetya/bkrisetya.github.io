@@ -36,9 +36,9 @@ I work at the intersection of research and policy, advising governments, interna
 
 ### Advisory & Affiliations
 
-- **[ISEAS – Yusof Ishak Institute](https://www.iseas.edu.sg/about-us/researchers/beltsazar-krisetya/)**, Singapore — Visiting Fellow, Media, Technology & Society Programme
+- **[ISEAS – Yusof Ishak Institute](https://www.iseas.edu.sg/about-us/researchers/beltsazar-krisetya/)**, Singapore — Visiting Fellow, Media, Technology & Society Programme (April 2025 to April 2026)
 - **[Centre for Strategic and International Studies (CSIS)](https://www.csis.or.id/scholar/beltsazar-krisetya/)**, Jakarta — Researcher, Department of Politics & Social Change. Led 10+ research projects on social media disinformation, online hate speech, data protection, and cybersecurity
-- **[Safer Internet Lab (SAIL)](https://saferinternetlab.org/)** — Founder and Principal Researcher, in collaboration with Google. Published 3 research reports, 2 policy briefs, and 2 op-eds ahead of Indonesia's 2024 elections
+- **[Safer Internet Lab (SAIL)](https://saferinternetlab.org/)** — Founder and Principal Researcher (2022 to January 2025), in collaboration with Google. Published 3 research reports, 2 policy briefs, and 2 op-eds ahead of Indonesia's 2024 elections
 - **[International Institute of Communications (IIC)](https://www.iicom.org/profile/beltsazar-krisetya/)** — Member
 - **Managing Global Governance (MGG)** — Country coordinator for Indonesia
 - **Peace Coalition (Koalisi Damai)** — Led policy advocacy to UNESCO, tech platforms, and election bodies to safeguard electoral integrity in 2024

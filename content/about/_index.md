@@ -11,9 +11,12 @@ Before starting my PhD, I spent several years as a policy researcher at [CSIS In
 ## Current Positions
 
 - **PhD Candidate**, [UCL STEaPP](https://profiles.ucl.ac.uk/102833-beltsazar-krisetya), London
-- **Visiting Fellow**, Media, Technology & Society Programme, [ISEAS – Yusof Ishak Institute](https://www.iseas.edu.sg/about-us/researchers/beltsazar-krisetya/), Singapore
 - **Researcher** (study leave), Department of Politics & Social Change, [CSIS Indonesia](https://www.csis.or.id/scholar/beltsazar-krisetya/), Jakarta
-- **Advisor**, [Safer Internet Lab (SAIL)](https://saferinternetlab.org/)
+
+## Previous Positions
+
+- **Visiting Fellow** (April 2025 to April 2026), Media, Technology & Society Programme, [ISEAS – Yusof Ishak Institute](https://www.iseas.edu.sg/about-us/researchers/beltsazar-krisetya/), Singapore
+- **Founder and Principal Researcher** (2022 to January 2025), then **Advisor** (to September 2025), [Safer Internet Lab (SAIL)](https://saferinternetlab.org/)
 
 ## Education
 
